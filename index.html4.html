@@ -1,0 +1,1267 @@
+<!DOCTYPE html>
+<html lang="gl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Madrid en Nadal 2026 — Guía cultural e familiar completa</title>
+  <style>
+    :root {
+      --bg: #f6f7f4;
+      --surface: #ffffff;
+      --sage: #6b8e78;
+      --sage-dark: #4f6d5a;
+      --sage-light: #e6efe9;
+      --warm: #f2e8df;
+      --rose: #e6d5d5;
+      --lavender: #e8e4f0;
+      --text: #2c3531;
+      --muted: #5c6b64;
+      --border: #d8e0da;
+      --accent: #b86b52;
+      --line1: #39a9dc;
+      --line2: #e6261f;
+      --line3: #ffd400;
+      --line4: #b25c28;
+      --line5: #8fd400;
+      --line6: #8b8f91;
+      --line7: #f58220;
+      --line9: #9b268e;
+      --line10: #0055a4;
+      --renfe: #6e2b62;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding-bottom: 4rem;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--sage) 0%, var(--sage-dark) 100%);
+      color: #ffffff;
+      padding: 2.3rem 1.5rem 2.1rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 0.45rem;
+    }
+
+    header p {
+      font-size: 1rem;
+      opacity: 0.94;
+    }
+
+    .container {
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 1rem 1rem 1rem 0.6rem;
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+    }
+
+    .tabs {
+      display: flex;
+      flex-direction: column;
+      gap: 0.28rem;
+      position: sticky;
+      top: 0.6rem;
+      flex-shrink: 0;
+      width: 56px;
+      z-index: 10;
+    }
+
+    .tab-btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 0.36rem 0.2rem;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.72rem;
+      font-weight: 600;
+      line-height: 1.15;
+      text-align: center;
+      text-decoration: none;
+      display: block;
+      transition: all 0.15s ease;
+      word-break: keep-all;
+    }
+
+    .tab-btn:hover {
+      background: var(--sage-light);
+      border-color: var(--sage);
+    }
+
+    .tab-btn.active {
+      background: var(--sage);
+      color: #ffffff;
+      border-color: var(--sage);
+    }
+
+    .content-area {
+      flex: 1;
+      min-width: 0;
+    }
+
+    @media (max-width: 520px) {
+      .container {
+        padding: 0.6rem 0.5rem 0.6rem 0.35rem;
+        gap: 0.45rem;
+      }
+      .tabs {
+        width: 48px;
+        top: 0.4rem;
+        gap: 0.22rem;
+      }
+      .tab-btn {
+        font-size: 0.66rem;
+        padding: 0.34rem 0.12rem;
+        border-radius: 7px;
+      }
+      .card {
+        padding: 1.05rem;
+      }
+    }
+
+    .js-enabled .panel {
+      display: none;
+    }
+
+    .js-enabled .panel.active {
+      display: block;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.55rem;
+      margin-bottom: 1.35rem;
+      box-shadow: 0 2px 6px rgba(44, 53, 49, 0.04);
+    }
+
+    .card h2 {
+      font-size: 1.35rem;
+      color: var(--sage-dark);
+      margin-bottom: 0.9rem;
+      padding-bottom: 0.45rem;
+      border-bottom: 2px solid var(--sage-light);
+    }
+
+    .card h3 {
+      font-size: 1.1rem;
+      color: var(--sage-dark);
+      margin: 1.25rem 0 0.5rem;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+      margin-top: 0.7rem;
+    }
+
+    .info-box {
+      background: var(--sage-light);
+      padding: 0.95rem 1.05rem;
+      border-radius: 10px;
+      font-size: 0.94rem;
+    }
+
+    .info-box.warm { background: var(--warm); }
+    .info-box.lavender { background: var(--lavender); }
+    .info-box.rose { background: var(--rose); }
+
+    .badge {
+      display: inline-block;
+      background: var(--sage-light);
+      color: var(--sage-dark);
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.2rem 0.6rem;
+      border-radius: 6px;
+      margin-right: 0.35rem;
+      margin-bottom: 0.25rem;
+      vertical-align: middle;
+    }
+
+    .badge.warn { background: #fae8e0; color: #8f4730; }
+    .badge.time { background: #e8e4f0; color: #463a61; }
+
+    .m-line {
+      display: inline-block;
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.76rem;
+      padding: 0.12rem 0.48rem;
+      border-radius: 4px;
+      margin: 0 0.15rem;
+      vertical-align: middle;
+    }
+    .m-l1 { background: var(--line1); }
+    .m-l2 { background: var(--line2); }
+    .m-l3 { background: var(--line3); color: #222; }
+    .m-l4 { background: var(--line4); }
+    .m-l5 { background: var(--line5); color: #222; }
+    .m-l6 { background: var(--line6); }
+    .m-l7 { background: var(--line7); }
+    .m-l9 { background: var(--line9); }
+    .m-l10 { background: var(--line10); }
+    .m-renfe { background: var(--renfe); }
+
+    .route-box {
+      background: #f4f7f5;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--sage);
+      border-radius: 8px;
+      padding: 0.85rem 1rem;
+      margin: 0.8rem 0;
+      font-size: 0.93rem;
+    }
+
+    .route-box strong.label {
+      color: var(--sage-dark);
+      display: block;
+      margin-bottom: 0.2rem;
+    }
+
+    .stop-item {
+      border-left: 3px solid var(--sage-light);
+      padding: 0.6rem 0 0.6rem 1.05rem;
+      margin-bottom: 0.85rem;
+      position: relative;
+    }
+
+    .stop-item.highlight {
+      border-left-color: var(--accent);
+      background: #fdf9f5;
+      padding: 0.8rem 1.05rem;
+      border-radius: 0 8px 8px 0;
+    }
+
+    .stop-title {
+      font-weight: 700;
+      color: var(--text);
+      font-size: 1.01rem;
+    }
+
+    .stop-meta {
+      font-size: 0.86rem;
+      color: var(--muted);
+      margin-bottom: 0.25rem;
+    }
+
+    .step-list {
+      list-style: none;
+      counter-reset: steps;
+      margin-top: 0.5rem;
+    }
+
+    .step-list li {
+      counter-increment: steps;
+      position: relative;
+      padding-left: 2.3rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .step-list li::before {
+      content: counter(steps);
+      position: absolute;
+      left: 0;
+      top: 0.1rem;
+      width: 1.6rem;
+      height: 1.6rem;
+      border-radius: 50%;
+      background: var(--sage);
+      color: #fff;
+      font-size: 0.85rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    ul.clean {
+      padding-left: 1.25rem;
+      margin-top: 0.4rem;
+    }
+
+    ul.clean li {
+      margin-bottom: 0.5rem;
+    }
+
+    details.alt-box {
+      margin-top: 0.7rem;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.45rem 0.75rem;
+    }
+
+    details.alt-box summary {
+      cursor: pointer;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--sage-dark);
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      user-select: none;
+    }
+
+    details.alt-box summary::-webkit-details-marker {
+      display: none;
+    }
+
+    details.alt-box summary::before {
+      content: "▸";
+      font-size: 0.9rem;
+      transition: transform 0.15s ease;
+    }
+
+    details.alt-box[open] summary::before {
+      transform: rotate(90deg);
+    }
+
+    details.alt-box .alt-content {
+      margin-top: 0.55rem;
+      padding-top: 0.55rem;
+      border-top: 1px solid var(--sage-light);
+      font-size: 0.9rem;
+    }
+
+    .note {
+      background: #fdf6f0;
+      border-left: 4px solid var(--accent);
+      padding: 0.85rem 1rem;
+      border-radius: 0 8px 8px 0;
+      margin-top: 0.9rem;
+      font-size: 0.92rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 0.8rem;
+      font-size: 0.9rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 0.62rem 0.7rem;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--sage-light);
+      color: var(--sage-dark);
+      font-weight: 600;
+    }
+
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.6rem;
+      padding: 0.55rem 0;
+      border-bottom: 1px solid var(--border);
+      cursor: pointer;
+    }
+
+    .check-item:last-child { border-bottom: none; }
+
+    .check-item input[type="checkbox"] {
+      margin-top: 0.25rem;
+      width: 1.1rem;
+      height: 1.1rem;
+      accent-color: var(--sage);
+    }
+
+    .check-item.done span {
+      text-decoration: line-through;
+      color: var(--muted);
+    }
+
+    @media print {
+      .tabs { display: none; }
+      .panel { display: block !important; page-break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Madrid en Nadal 2026 — Guía cultural e literaria</h1>
+  <p>Do 26 ao 30 de decembro · 4 persoas · Aloxamento en rúa de San Leopoldo, 23 (Tetuán / Ventilla)</p>
+</header>
+
+<div class="container">
+  <nav class="tabs" role="tablist" aria-label="Días da viaxe">
+    <a href="#sabado" class="tab-btn active" data-tab="sabado" title="Sábado 26">Sá 26</a>
+    <a href="#domingo" class="tab-btn" data-tab="domingo" title="Domingo 27">Do 27</a>
+    <a href="#luns" class="tab-btn" data-tab="luns" title="Luns 28">Lu 28</a>
+    <a href="#martes" class="tab-btn" data-tab="martes" title="Martes 29">Ma 29</a>
+    <a href="#mercores" class="tab-btn" data-tab="mercores" title="Mércores 30">Mé 30</a>
+    <a href="#metros" class="tab-btn" data-tab="metros" title="Metros">Metro</a>
+    <a href="#pitis" class="tab-btn" data-tab="pitis" title="Pitis">Pitis</a>
+    <a href="#aloxamento" class="tab-btn" data-tab="aloxamento" title="Aloxamento e checklist">Casa</a>
+    <a href="#maleta" class="tab-btn" data-tab="maleta" title="Lista maleta">Maleta</a>
+    <a href="#repositorio" class="tab-btn" data-tab="repositorio" title="Repositorio (Plan B)">Plan B</a>
+  </nav>
+
+  <div class="content-area">
+  <!-- SÁBADO 26 -->
+  <section id="sabado" class="panel active">
+    <div class="card">
+      <h2>Sábado 26 de decembro · Chegada, instalación e ruta de San Ginés</h2>
+      <div class="route-box">
+        <strong class="label">1. Traslado desde Pitis ao apartamento (1 só transbordo)</strong>
+        Aparcadoiro disuasorio de <strong>Pitis</strong> → <span class="m-line m-renfe">C-7 / C-8</span> ata <strong>Chamartín</strong> (2 paradas, 10–12 min, 6,80 € total) → transbordo accesible a <span class="m-line m-l1">L1</span> (dirección <em>Valdecarros</em>) ata <strong>Valdeacederas</strong> (2 paradas) → 6 min a pé polo chairo ata <strong>rúa de San Leopoldo, 23</strong>.
+      </div>
+      <ul class="clean">
+        <li><strong>Tarde:</strong> check-in, deixar maletas e baixar 5 min a pé ao <strong>Mercado de San Leopoldo</strong> (n.º 8) ou ao <strong>Unide Market</strong> (rúa de Alemania, 10) para mercar leite, froita e almorzos.</li>
+      </ul>
+
+      <div class="route-box">
+        <strong class="label">2. Noite: baixada ao Madrid dos Austrias e San Ginés</strong>
+        <strong>Ida:</strong> desde <strong>Valdeacederas</strong> <span class="m-line m-l1">L1</span> (dirección <em>Valdecarros</em>) ata <strong>Sol</strong> (directo, sen transbordo, ~20 min).<br>
+        <strong>Volta:</strong> desde <strong>Sol</strong> <span class="m-line m-l1">L1</span> (dirección <em>Pinar de Chamartín</em>) ata <strong>Valdeacederas</strong> (directo).
+      </div>
+
+      <h3>Paseo cultural arredor de San Ginés</h3>
+      <p>Saíndo de <strong>Sol</strong> pola rúa Arenal, toda esta zona é o corazón do <strong>Madrid dos Austrias</strong>. Podes facer este paseo circular antes ou despois de tomar o chocolate:</p>
+
+      <div class="stop-item">
+        <div class="stop-title">1. Porta do Sol e Km 0</div>
+        <div class="stop-meta">Inicio da ruta a pé · Luces de Nadal</div>
+        <p>Ademais da gran árbore de Nadal e do ambiente nocturno, fronte á Casa de Correos está a placa do <strong>Quilómetro 0</strong> das estradas radiais españolas e a estatua do <strong>Oso e o Madroño</strong>. No lado leste da praza podedes ver a fachada da antiga libraría e café onde se xuntaban escritores de todas as épocas.</p>
+      </div>
+
+      <div class="stop-item">
+        <div class="stop-title">2. Rúa Arenal e Igrexa de San Ginés de Arlés</div>
+        <div class="stop-meta">Rúa do Arenal, 13 (xusto á entrada do pasadizo)</div>
+        <p>Unha das igrexas máis antigas de Madrid (documentada desde o século XVII, aínda que reconstruída tras varios incendios). No seu interior garda obras de arte como <em>A expulsión dos mercadores do templo</em> de <strong>El Greco</strong>. Aquí foi bautizado <strong>Francisco de Quevedo</strong> en 1580 e aquí casou <strong>Lope de Vega</strong> coa súa segunda muller, Juana de Guardo, en 1598.</p>
+      </div>
+
+      <div class="stop-item highlight">
+        <div class="stop-title">3. Chocolatería San Ginés</div>
+        <div class="stop-meta">Pasadizo de San Ginés, 5 · Aberta desde 1894 · <span class="badge">Sábado: 24 horas</span> <span class="badge warn">Non acepta reserva</span></div>
+        <p>Fundada en <strong>1894</strong> aproveitando unha antiga pousada do século XVII, foi un lugar de reunión clásico para trasnoitadores, artistas e literatos que saían dos teatros próximos. A súa estética decimonónica (mármore branco, espellos, madeira e mesas pequenas) mantén o aire da vella Madrid. O seu clásico é o chocolate espeso con churros ou porras. <strong>O sábado abre 24 horas (pecha ás 24:00 h / sen problema de horario) e non se aceptan reservas</strong> en Nadal, así que funciona por orde de chegada; en Nadal adoita haber cola, pero avanza rápido.</p>
+        <details class="alt-box">
+          <summary>Alternativas se San Ginés ten moita cola</summary>
+          <div class="alt-content">
+            <ul class="clean" style="margin-top:0;">
+              <li><strong>Chocolatería Valor</strong> (<em>rúa do Postigo de San Martín, 7</em>): a 5 min subindo cara a Callao. Local amplo e cómodo para sentar os 4, con chocolate espeso e churros.</li>
+              <li><strong>Chocolat Madrid</strong> (<em>rúa de Santa María, 30</em>): cara ao Barrio das Letras. Pequena e acolledora, moi artesanal e menos masificada.</li>
+              <li><strong>La Mallorquina</strong> (<em>Porta do Sol, 8</em>): salón de té no andar de arriba para entrar en calor rápido con napolitanas de chocolate e cafés.</li>
+              <li><strong>Opción para levar:</strong> no propio San Ginés (ou churrarías de Sol / Ópera) a cola de <em>take away</em> adoita ir moito máis rápido ca a de mesa.</li>
+            </ul>
+          </div>
+        </details>
+      </div>
+
+      <div class="stop-item">
+        <div class="stop-title">4. Pasadizo de San Ginés e librarías de vello</div>
+        <div class="stop-meta">Xunto á propia chocolatería</div>
+        <p>No mesmo pasadizo atoparedes a entrada dunha das <strong>librarías de vello e ocasión</strong> máis antigas e pintorescas de Madrid, con volumes antigos expostos en estanterías abertas á rúa, que lle dá un aire moi literario ao recuncho.</p>
+      </div>
+
+      <div class="stop-item">
+        <div class="stop-title">5. Teatro Real e Praza de Oriente (a 4 min de San Ginés)</div>
+        <div class="stop-meta">Plaza de Isabel II / Plaza de Oriente</div>
+        <p>Se camiñades uns pasos ata o final da rúa Arenal, desembocades na <strong>Praza de Isabel II (Ópera)</strong> co <strong>Teatro Real</strong> iluminado de noite e, xusto detrás, a <strong>Praza de Oriente</strong> e o <strong>Palacio Real</strong>. É unha das vistas nocturnas máis bonitas da cidade e en Nadal está moito máis tranquila ca a Porta do Sol.</p>
+      </div>
+
+      <div class="stop-item">
+        <div class="stop-title">6. Praza Maior e Arco de Cuchilleros (a 4 min pola rúa Bordadores / rúa Maior)</div>
+        <div class="stop-meta">Centro do Madrid dos Austrias · Mercado de Nadal</div>
+        <p>De volta cara a Sol, baixade pola <strong>rúa Bordadores</strong> ata a <strong>rúa Maior</strong> (onde hai placas de edificios históricos e casas de autores) e entrade na <strong>Praza Maior</strong> baixo os soportais. En Nadal está montado o tradicional mercado de Nadal, coa iluminación e a estatua ecuestre de Felipe III no centro. Achegádevos tamén á esquina suroeste para baixar ou asomarvos ao <strong>Arco de Cuchilleros</strong>, un dos recunchos máis fotografados da cidade, coa súa escalinata empinada de ladrillo e tabernas históricas, moi presente nas novelas de <strong>Benito Pérez Galdós</strong>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOMINGO 27 -->
+  <section id="domingo" class="panel">
+    <div class="card">
+      <h2>Domingo 27 de decembro · Barrio das Letras, Lope de Vega, Prado e Cuesta de Moyano</h2>
+      <div class="route-box">
+        <strong class="label">Ida ao Barrio das Letras</strong>
+        Desde <strong>Valdeacederas</strong> <span class="m-line m-l1">L1</span> (dirección <em>Valdecarros</em>) ata <strong>Antón Martín</strong> (directo, sen transbordo). Saíde cara á rúa de León / rúa de Cervantes.
+      </div>
+
+      <h3>Percorrido literario completo polo Barrio das Letras (10:00–12:00 h)</h3>
+      <p>O chan das rúas peonís (como a rúa de Huertas) está gravado con versos e citas de autores do Século de Ouro. Estas son as paradas esenciais:</p>
+
+      <div class="stop-item">
+        <div class="stop-title">1. Edificio das Cortes (Congreso dos Deputados)</div>
+        <div class="stop-meta">Plaza de las Cortes, s/n</div>
+        <p>Fachada neoclásica cos famosos leóns de bronce (<em>Daoiz y Velarde</em>) na escalinata principal. Marca o límite norte do Barrio das Letras.</p>
+      </div>
+
+      <div class="stop-item">
+        <div class="stop-title">2. Convento de las Trinitarias Descalzas</div>
+        <div class="stop-meta">Rúa de Lope de Vega, 18</div>
+        <p>Aquí foi soterrado <strong>Miguel de Cervantes</strong> en 1616 (e aquí permanecen os restos localizados en 2015). Na fachada hai placas conmemorativas que lembran ao autor do <em>Quixote</em> e á súa filla Isabel, que profesou como monxa neste convento.</p>
+      </div>
+
+      <div class="stop-item">
+        <div class="stop-title">3. Casa de Cervantes</div>
+        <div class="stop-meta">Rúa de León, 8 (esquina rúa de Cervantes)</div>
+        <p>Solar onde estivo a vivenda na que Cervantes pasou os seus últimos anos e morreu o 22 de abril de 1616. Un medallón e unha placa lembran que alí concluíu obras como a segunda parte do <em>Quixote</em> e <em>Los trabajos de Persiles y Sigismunda</em>.</p>
+      </div>
+
+      <div class="stop-item highlight">
+        <div class="stop-title">4. Casa Museo de Lope de Vega · RESERVA 12:00 h</div>
+        <div class="stop-meta">Rúa de Cervantes, 11 · <span class="badge">4 entradas reservadas</span> <span class="badge time">12:00 h</span></div>
+        <p>Parada central da mañá. A casa orixinal na que viviu <strong>Lope de Vega</strong> os seus últimos 25 anos (1610–1635), conservada cunha ambientación excepcional: o estudo, a capela, a cociña, o cuarto e o xardín-horta interior. Chegar 10 min antes da hora.</p>
+      </div>
+
+      <div class="stop-item">
+        <div class="stop-title">5. Casa de Quevedo e imprenta do Quixote</div>
+        <div class="stop-meta">Rúa de Quevedo / rúa de Atocha, 87</div>
+        <p>Arredor da rúa de Quevedo e de Lope de Vega residiu <strong>Francisco de Quevedo</strong>, célebre rival de Góngora (a anécdota favorita das nenas: conta a tradición que Quevedo mercou a casa de Góngora só para botalo á rúa). Baixando cara a Atocha 87 está a placa da imprenta de <strong>Juan de la Cuesta</strong>, onde saíu do prelo a primeira edición do <em>Quixote</em> en 1605.</p>
+      </div>
+
+      <div class="stop-item">
+        <div class="stop-title">6. Casa de Góngora</div>
+        <div class="stop-meta">Rúa de Lope de Vega / rúa de Cantarranas</div>
+        <p>A poucos pasos de Lope e Quevedo viviu <strong>Luis de Góngora</strong> durante a súa etapa madrileña, no mesmo cruce de rúas que concentra os maiores xenios do Século de Ouro.</p>
+      </div>
+
+      <div class="stop-item">
+        <div class="stop-title">7. Praza de Santa Ana</div>
+        <div class="stop-meta">Corazón do Barrio das Letras</div>
+        <p>Espazo amplo e luminoso ideal para facer unha parada coas nenas e admirar a arquitectura teatral da praza.</p>
+      </div>
+
+      <div class="stop-item">
+        <div class="stop-title">8. Teatro Español</div>
+        <div class="stop-meta">Rúa do Príncipe, 25 (fronte á Praza de Santa Ana)</div>
+        <p>O teatro máis antigo de Europa en funcionamento continuo (orixe no <em>Corral del Príncipe</em> do Século de Ouro). Na súa fachada figuran gravados os nomes dos grandes dramaturgos españois.</p>
+      </div>
+
+      <div class="stop-item">
+        <div class="stop-title">9. Estatua de Federico García Lorca</div>
+        <div class="stop-meta">Praza de Santa Ana (fronte ao Teatro Español)</div>
+        <p>Escultura en bronce de Federico García Lorca mirando cara ao Teatro Español, sostendo unha pomba nas mans.</p>
+      </div>
+
+      <div class="stop-item">
+        <div class="stop-title">10. Callejón del Gato (espellos de Valle-Inclán)</div>
+        <div class="stop-meta">Rúa de Álvarez Gato</div>
+        <p>Ruela célebre por aparecer en <em>Luces de bohemia</em> de <strong>Ramón María del Valle-Inclán</strong>, onde Max Estrella explica a teoría do <em>esperpento</em> ante os espellos cóncavos e convexos da fachada. Os espellos seguen alí e encántanlles ás nenas.</p>
+      </div>
+
+      <div class="stop-item">
+        <div class="stop-title">11. Ateneo de Madrid</div>
+        <div class="stop-meta">Rúa del Prado, 21 · Barrio das Letras</div>
+        <p>Histórica institución cultural e literaria situada no propio Barrio das Letras. Normalmente permite acceder a parte das súas salas e exposicións e organiza visitas guiadas á biblioteca, ao salón de actos e a <em>La Cacharrería</em> (o salón dos faladoiros). Convén comprobar horarios de Nadal en <em>ateneodemadrid.com</em>.</p>
+      </div>
+
+      <h3>Tarde: xantar, Museo do Prado, Cuesta de Moyano e luces</h3>
+      <ul class="clean">
+        <li><span class="badge time">13:00–15:00 h</span> <strong>Xantar en La Pizzateca</strong> (<em>rúa del León, 35</em>): moi preto da Casa Museo de Lope de Vega, ideal coas nenas e moi económico (pizzas ao corte ou para sentar un momento; abre os domingos de 13:00 a 17:00 h).</li>
+        <li><span class="badge time">15:30 h</span> <strong>Museo do Prado</strong> (a 7 min a pé desde Cervantes baixando ao Paseo del Prado) <span class="badge">Entrada ordinaria comprada; gratuítas en taquilla</span>.</li>
+      </ul>
+
+      <div class="stop-item highlight">
+        <div class="stop-title">Cuesta de Moyano (feira permanente de libros)</div>
+        <div class="stop-meta">Rúa de Claudio Moyano · A 5–7 min a pé baixando desde o Museo do Prado cara a Atocha</div>
+        <p>Inaugurada en <strong>1925</strong> e declarada <em>Espacio Cultural</em>, é a mítica rúa peonil con <strong>30 casetas de madeira</strong> de libros antigos, de ocasión e segunda man. Xenial para buscar clásicos descatalogados, edicións antigas, cómics ou libros infantís e xuvenís para as nenas. Moitas casetas abren tamén os domingos pola tarde (arredor das 16:30–19:00 h, segundo o frío).</p>
+      </div>
+
+      <ul class="clean">
+        <li><strong>Final da tarde:</strong> desde a Cuesta de Moyano podedes subir pola beira do <strong>Parque do Retiro</strong> ou achegarvos ata o exterior da <strong>Fonte de Cibeles</strong> e a <strong>Porta de Alcalá</strong> para ver a iluminación de Nadal.</li>
+      </ul>
+
+      <div class="route-box">
+        <strong class="label">Volta ao apartamento</strong>
+        Desde a Cuesta de Moyano, camiñade 2 min ata <strong>Estación del Arte</strong> (Atocha) e collede <span class="m-line m-l1">L1</span> (dirección <em>Pinar de Chamartín</em>) directo ata <strong>Valdeacederas</strong>.
+      </div>
+    </div>
+  </section>
+
+  <!-- LUNS 28 -->
+  <section id="luns" class="panel">
+    <div class="card">
+      <h2>Luns 28 de decembro · Dúas opcións (Parque de Atracciones ou Plan de interior)</h2>
+      <p>O Parque de Atracciones <strong>non está descartado de todo</strong>, así que quedan recollidas as dúas opcións completas para decidir segundo o frío que faga ese día.</p>
+
+      <h3>Opción A · Parque de Atracciones de Madrid (Casa de Campo)</h3>
+      <div class="route-box">
+        <strong class="label">Como chegar desde o apartamento (1 transbordo)</strong>
+        Desde <strong>Valdeacederas</strong> <span class="m-line m-l1">L1</span> (dirección <em>Valdecarros</em>) ata <strong>Plaza de Castilla</strong> (1 parada) → transbordo a <span class="m-line m-l10">L10</span> (dirección <em>Puerta del Sur</em>) ata <strong>Batán</strong> (8 paradas). Saída directa á entrada do parque (uns 3–5 min a pé seguindo os sinais).<br>
+        <strong>Volta:</strong> desde <strong>Batán</strong> <span class="m-line m-l10">L10</span> (dirección <em>Hospital Infanta Sofía</em>) ata <strong>Plaza de Castilla</strong> → <span class="m-line m-l1">L1</span> (dirección <em>Pinar de Chamartín</em>) ata <strong>Valdeacederas</strong>.
+      </div>
+      <div class="info-grid">
+        <div class="info-box warm">
+          <strong>Zonas para nenas de 8 e 11 anos</strong><br>
+          <strong>Nickelodeon Land</strong> (máis tranquila/familiar) e <strong>La Jungla / Zona Maquinismo</strong> (atraccións intermedias como <em>Los Fiordos</em>, <em>Los Rápidos</em> ou <em>Tarántula</em> se lles gusta a emoción). En Nadal hai ambientación especial e espectáculos de tempada.
+        </div>
+        <div class="info-box">
+          <strong>Consello de frío</strong><br>
+          A Casa de Campo é máis fría ca o centro. Levade varias capas, gorro, luvas e bufanda, e aproveitade as horas centrais do día (12:00–17:00 h).
+        </div>
+        <div class="info-box lavender">
+          <strong>Entradas: mercar online</strong><br>
+          • <strong>Online:</strong> desde <strong>23,90 €</strong> (xeral e reducida).<br>
+          • <strong>En taquilla:</strong> <strong>44,90 €</strong> xeral / <strong>35,90 €</strong> reducida.<br>
+          <em>Consello:</em> agardar ao domingo/luns para ver o tempo e mercalas no móbil antes de saír.
+        </div>
+      </div>
+
+      <h4>Onde comer dentro do Parque de Atracciones (económico)</h4>
+      <div class="info-box warm" style="margin: 0.7rem 0 1rem;">
+        <strong>Opcións escollidas (o máis barato e aceptable):</strong><br>
+        • <strong>Domino's Pizza</strong> (Maquinismo): porcións soltas a <strong>4,50 €</strong> (moi barato se só queredes un bocado rápido ou compartir pizzas).<br>
+        • <strong>Menú Express online</strong> (desde <strong>11,86 €</strong>): para canxear en <em>El Templete</em> (bocadillo de tortilla/bacon/lomo) ou en <em>Nickelodeon Café</em> (hamburguesa).<br>
+        <span style="font-size:0.86rem; color:var(--muted);"><em>(Buffet Gran Avenida descartado por prezo).</em></span>
+      </div>
+      <table>
+        <thead>
+          <tr>
+            <th>Restaurante / opción</th>
+            <th>Tipo de comida</th>
+            <th>Prezo aprox. e valoración</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Domino's Pizza</strong> (Maquinismo)</td>
+            <td>Porcións de pizza ou pizzas enteiras (opción sen glute e vegana)</td>
+            <td><strong>4,50 €</strong> a porción. A opción máis barata e práctica dentro do parque.</td>
+          </tr>
+          <tr>
+            <td><strong>Menú Express online</strong> (canxeable en <em>El Templete</em> ou <em>Nickelodeon Café</em>)</td>
+            <td>Bocadillo, hamburguesa ou perrito + patacas + bebida</td>
+            <td><strong>Desde 11,86 €</strong> (+1,50 € fianza vaso). Moi bo prezo se se merca por adiantado na web.</td>
+          </tr>
+          <tr>
+            <td><strong>El Templete</strong> (en taquilla)</td>
+            <td>Bocadillos (tortilla, bacon e queixo, lomo e queixo), hot dog e patacas</td>
+            <td><strong>14,95 €</strong> menú (infantil 11,90 €). Aceptable para comer rápido e quente.</td>
+          </tr>
+          <tr>
+            <td><strong>Nickelodeon Café</strong> (en taquilla)</td>
+            <td>Hamburguesas 100 % vacún, polo, vegana e ensaladas</td>
+            <td><strong>14,95 €</strong> menú (infantil 11,90 €). Cómoda para ir coas nenas en Nickelodeon Land.</td>
+          </tr>
+          <tr>
+            <td><strong>Comida propia (picnic)</strong></td>
+            <td>Bocadillos levados do apartamento</td>
+            <td>A opción máis barata de todas (revisade as normas de acceso vixentes para mochilas e bebidas).</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <hr style="border:none; border-top:2px dashed var(--border); margin: 1.8rem 0;">
+
+      <h3>Opción B · Plan de interior (se fai demasiado frío para o parque)</h3>
+      <p>Se o luns amence moi frío, tedes estas tres alternativas de interior con transporte moi cómodo:</p>
+
+      <div class="stop-item">
+        <div class="stop-title">B1. Museo Nacional de Ciencias Naturales (MNCN)</div>
+        <div class="stop-meta">Rúa de José Gutiérrez Abascal, 2 · Un dos museos científicos máis antigos de Europa (s. XVIII)</div>
+        <p><strong>Como chegar:</strong> <strong>Valdeacederas</strong> <span class="m-line m-l1">L1</span> ata <strong>Plaza de Castilla</strong> (1 parada) → <span class="m-line m-l10">L10</span> ata <strong>Nuevos Ministerios</strong> (2 paradas) → 10 min a pé. (Volta igual á inversa).<br>
+        <strong>Que ver:</strong> esqueletos de dinosauros (como o <em>Diplodocus</em>), fauna ibérica, minerais e gabinetes históricos. Moi preto dos xardíns da <strong>Residencia de Estudiantes</strong>.</p>
+      </div>
+
+      <div class="stop-item">
+        <div class="stop-title">B2. Museo de las Ilusiones</div>
+        <div class="stop-meta">Rúa del Doctor Cortezo, 8 · Moi interactivo e divertido para 8 e 11 anos</div>
+        <p><strong>Como chegar:</strong> <strong>Valdeacederas</strong> <span class="m-line m-l1">L1</span> (dirección <em>Valdecarros</em>) ata <strong>Tirso de Molina</strong> (directo, sen transbordo) → 3 min a pé.<br>
+        <strong>Pola zona:</strong> xusto á beira da praza de <strong>Tirso de Molina</strong> (estatua do dramaturgo e antigo convento da Merced) e a 5 min de <strong>Jacinto Benavente</strong> e a <strong>Praza Maior</strong>.</p>
+      </div>
+
+      <div class="stop-item">
+        <div class="stop-title">B3. IKONO (experiencia inmersiva)</div>
+        <div class="stop-meta">Rúa de Sánchez Bustillo, 7 · Fronte ao Museo Reina Sofía</div>
+        <p><strong>Como chegar:</strong> <strong>Valdeacederas</strong> <span class="m-line m-l1">L1</span> (dirección <em>Valdecarros</em>) ata <strong>Estación del Arte</strong> (directo, sen transbordo) → 2 min a pé.<br>
+        <strong>Pola zona:</strong> xusto enfronte do <strong>Museo Reina Sofía</strong> (antigo Hospital de San Carlos, século XVIII) e a 3 min a pé da <strong>Cuesta de Moyano</strong>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARTES 29 -->
+  <section id="martes" class="panel">
+    <div class="card">
+      <h2>Martes 29 de decembro · MAN, Residencia de Estudiantes, Retiro e Café Gijón</h2>
+
+      <div class="route-box">
+        <strong class="label">1. Mañá: cara ao Museo Arqueolóxico Nacional (MAN)</strong>
+        Desde <strong>Valdeacederas</strong> <span class="m-line m-l1">L1</span> (dirección <em>Valdecarros</em>) ata <strong>Bilbao</strong> → transbordo a <span class="m-line m-l4">L4</span> (dirección <em>Pinar de Chamartín</em>) ata <strong>Serrano</strong> (3 paradas). A 2 min a pé de <em>rúa de Serrano, 13</em>.
+      </div>
+
+      <div class="stop-item">
+        <div class="stop-title">Museo Arqueolóxico Nacional (MAN)</div>
+        <div class="stop-meta">Rúa de Serrano, 13 · Fundado por Isabel II en 1867</div>
+        <p>Pezas imprescindibles coas nenas: a <strong>Dama de Elche</strong>, a <strong>Dama de Baza</strong>, o tesouro de Guarrazar, os mosaicos romanos e a recreación da <strong>cova de Altamira</strong> (no exterior, xardín).</p>
+      </div>
+
+      <div class="stop-item">
+        <div class="stop-title">Biblioteca Nacional de España (no mesmo edificio, pola banda de Recoletos)</div>
+        <div class="stop-meta">Paseo de Recoletos, 20–22</div>
+        <p>O MAN comparte o gran edificio neoclásico coa <strong>Biblioteca Nacional</strong>. Merece a pena rodear a esquina ata a súa fachada principal de Recoletos para ver a escalinata cos medallóns e esculturas de <strong>Cervantes, Lope de Vega, Afonso X o Sabio, Nebrija, San Isidoro e Luis Vives</strong>.</p>
+      </div>
+
+      <div class="route-box">
+        <strong class="label">2. Mediodía: do MAN á Residencia de Estudiantes (14:00 h)</strong>
+        Desde <strong>Serrano</strong> <span class="m-line m-l4">L4</span> → <strong>Avenida de América</strong> → <span class="m-line m-l6">L6</span> ata <strong>República Argentina</strong> (1 parada) → 6 min a pé ata a <em>rúa del Pinar, 21</em>.
+      </div>
+
+      <div class="stop-item highlight">
+        <div class="stop-title">Residencia de Estudiantes · XANTAR 14:00 h</div>
+        <div class="stop-meta">Rúa del Pinar, 21 · <span class="badge">Reserva a nome de Carme Pernas (4 pax)</span> <span class="badge time">14:00 h</span></div>
+        <p>Fundada en <strong>1910</strong> no espírito da <em>Institución Libre de Enseñanza</em>, foi o centro neurálxico da <strong>Xeración do 27</strong> e da Idade de Prata. Por estes pavillóns de ladrillo e xardíns de loureiros e adelfas pasaron <strong>Federico García Lorca, Salvador Dalí, Luis Buñuel, Rafael Alberti, Pepín Bello</strong> e conferencias de <strong>Albert Einstein, Marie Curie ou H. G. Wells</strong>. Visitade os pavillóns e o xardín antes ou despois do xantar, segundo o tempo.</p>
+      </div>
+
+      <div class="route-box">
+        <strong class="label">3. Tarde: Parque do Retiro e merenda literaria no Café Gijón</strong>
+        Desde <strong>República Argentina</strong> <span class="m-line m-l6">L6</span> → <strong>Avenida de América</strong> → <span class="m-line m-l4">L4</span> ata <strong>Serrano / Retiro</strong>. Paseo polo <strong>Parque do Retiro</strong> (Estanque Grande, Palacio de Cristal exterior) e saída pola <strong>Porta de Alcalá</strong> baixando cara ao <strong>Paseo de Recoletos, 21</strong>.
+      </div>
+
+      <div class="stop-item highlight">
+        <div class="stop-title">Café Gijón · O gran café literario de Madrid</div>
+        <div class="stop-meta">Paseo de Recoletos, 21 · Fundado en 1888 · <span class="badge">Acepta reserva</span> <span class="badge time">Tel. 915 22 37 37</span></div>
+        <p>Un dos cafés literarios máis míticos de Europa. Fundado polo asturiano Gumersindo García en <strong>1888</strong>, acolleu os faladoiros de <strong>Benito Pérez Galdós, Valle-Inclán, Federico García Lorca, Severo Ochoa, Gerardo Diego, Francisco Umbral, Camilo José Cela</strong> e moitos outros escritores e xornalistas do século XX. Mantén as súas mesas de mármore, os espellos e as lámpadas clásicas, ademais da terraza cuberta no bulevar de Recoletos. Pide un chocolate, café ou merenda mirando o ambiente histórico. <strong>Acepta reservas: debemos reservar</strong> chamando ao <strong>915 22 37 37</strong> para asegurar mesa sendo 4 persoas.</p>
+      </div>
+
+      <div class="stop-item">
+        <div class="stop-title">Estación de Recoletos / Praza de Colón e monumentos próximos</div>
+        <div class="stop-meta">A 2 min do Café Gijón</div>
+        <p>Ao saír do Café Gijón tedes diante os xardíns da <strong>Praza de Colón</strong> e o bulevar de Recoletos iluminado.</p>
+      </div>
+
+      <div class="stop-item highlight">
+        <div class="stop-title">Opción extra · Sociedad Cervantina (Imprenta del Quijote)</div>
+        <div class="stop-meta">Rúa de Atocha, 87 · <span class="badge time">Martes 18:30 h</span> <span class="badge">Reserva previa</span></div>
+        <p>Se vos apetece redondear a tarde literaria, os martes adoita haber visita guiada ás <strong>18:30 h</strong> (~1 h, ~5,50 €). Convén chamar antes para confirmar horarios e dispoñibilidade nestas datas de Nadal.</p>
+      </div>
+
+      <div class="route-box">
+        <strong class="label">Volta ao apartamento</strong>
+        Desde <strong>Colón</strong> <span class="m-line m-l4">L4</span> (2 paradas) ata <strong>Bilbao</strong> → transbordo a <span class="m-line m-l1">L1</span> (dirección <em>Pinar de Chamartín</em>) directo ata <strong>Valdeacederas</strong>.
+      </div>
+    </div>
+  </section>
+
+  <!-- MÉRCORES 30 -->
+  <section id="mercores" class="panel">
+    <div class="card">
+      <h2>Mércores 30 de decembro · Maletas, Velintonia, Chamberí e volta a Pitis</h2>
+      <ul class="clean">
+        <li><span class="badge time">Antes das 11:00 h</span> <strong>Check-out do apartamento</strong> (rúa de San Leopoldo, 23).</li>
+      </ul>
+
+      <div class="route-box">
+        <strong class="label">1. Deixar as maletas en consigna en Chamartín</strong>
+        Desde <strong>Valdeacederas</strong> <span class="m-line m-l1">L1</span> (dirección <em>Pinar de Chamartín</em>) ata <strong>Chamartín</strong> (2 paradas). Deixades as maletas na consigna da estación.
+      </div>
+
+      <div class="route-box">
+        <strong class="label">2. Visita exterior a Velintonia (casa de Vicente Aleixandre)</strong>
+        Desde <strong>Chamartín</strong> <span class="m-line m-l1">L1</span> ata <strong>Cuatro Caminos</strong> (5 paradas) → transbordo a <span class="m-line m-l6">L6</span> (dirección <em>Laguna</em>) ata <strong>Vicente Aleixandre</strong> (1 parada) → 3 min a pé ata <em>rúa de Vicente Aleixandre, 3</em>.
+      </div>
+
+      <div class="stop-item highlight">
+        <div class="stop-title">Velintonia — A casa da Xeración do 27</div>
+        <div class="stop-meta">Rúa de Vicente Aleixandre, 3 · Visita exterior</div>
+        <p>Vivenda do Premio Nobel de Literatura <strong>Vicente Aleixandre</strong> (1977) durante case cincuenta anos. Coñecida como <em>Velintonia</em> polo antigo nome da rúa, foi a verdadeira casa-sede da poesía española do século XX: polas súas habitacións e o seu xardín (co famoso cedro que plantou el mesmo) pasaron <strong>Lorca, Miguel Hernández, Neruda, Cernuda, Dámaso Alonso, Bousoño</strong> e xeracións enteiras de poetas mozos da posguerra.</p>
+      </div>
+
+      <div class="route-box">
+        <strong class="label">3. Estación de Chamberí (Andén 0)</strong>
+        Desde <strong>Vicente Aleixandre</strong> <span class="m-line m-l6">L6</span> ata <strong>Cuatro Caminos</strong> (1 parada) → <span class="m-line m-l1">L1</span> (dirección <em>Valdecarros</em>) ata <strong>Iglesia</strong> (2 paradas). Saída na <em>Praza de Chamberí</em> (a 1 min do museo do Andén 0).
+      </div>
+
+      <div class="stop-item">
+        <div class="stop-title">Estación de Chamberí (Andén 0 — «A estación pantasma»)</div>
+        <div class="stop-meta">Praza de Chamberí, s/n · Deseñada por Antonio Palacios en 1919</div>
+        <p>Inaugurada en <strong>1919</strong> na primeira liña do Metro de Madrid e deseñada polo arquitecto galego <strong>Antonio Palacios</strong> (o mesmo do Palacio de Cibeles e do Círculo de Belas Artes). Pechouse en <strong>1966</strong> e conservouse tal cal estaba nos anos 60: os seus azulexos brancos e azuis, os antigos billeteiros, os tornos de época e os carteis publicitarios de cerámica orixinais. É un museo gratuito fascinante para as nenas.</p>
+      </div>
+
+      <div class="route-box">
+        <strong class="label">4. Recoller maletas e volta ao coche en Pitis</strong>
+        Desde <strong>Iglesia</strong> <span class="m-line m-l1">L1</span> (dirección <em>Pinar de Chamartín</em>) directo ata <strong>Chamartín</strong> (7 paradas). Recollede as maletas na consigna e colledes o <span class="m-line m-renfe">C-7 / C-8</span> (recargando o soporte <em>Renfe&amp;Tú</em> do sábado) ata <strong>Pitis</strong> sobre as <strong>13:00–14:00 h</strong>.
+      </div>
+    </div>
+  </section>
+
+  <!-- METROS -->
+  <section id="metros" class="panel">
+    <div class="card">
+      <h2>Resumo de todos os desprazamentos en Metro e Cercanías</h2>
+      <p>Desde o apartamento en <strong>rúa de San Leopoldo, 23</strong> a parada de metro de referencia é <strong>Valdeacederas</strong> (<span class="m-line m-l1">L1</span>, a 6 min a pé). A outra parada moi próxima é <strong>Ventilla</strong> (<span class="m-line m-l9">L9</span>, a 4–5 min).</p>
+      <div class="info-box warm" style="margin: 0.9rem 0;">
+        <strong>Cálculo de viaxes para recargar a tarxeta Multi:</strong><br>
+        En total están previstos <strong>15 desprazamentos en metro por persoa</strong> = <strong>60 viaxes en total para os 4</strong> (equivalenten a <strong>6 bonos Metrobús de 10 viaxes</strong>).<br>
+        <span style="font-size:0.88rem; color:var(--muted);">Sáb 26: 3/persoa · Dom 27: 2/persoa · Lun 28: 2/persoa · Mar 29: 4/persoa · Mér 30: 4/persoa. (Os transbordos dentro do metro non volven descontar viaxe; Cercanías Renfe Pitis ↔ Chamartín vai á parte).</span>
+      </div>
+      <table>
+        <thead>
+          <tr>
+            <th>Día / Traxecto</th>
+            <th>Liña(s)</th>
+            <th>Parada de subida</th>
+            <th>Transbordo</th>
+            <th>Parada de baixada</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Sáb 26</strong> · Pitis → Apartamento</td>
+            <td><span class="m-line m-renfe">C-7/C-8</span> + <span class="m-line m-l1">L1</span></td>
+            <td>Pitis (Cercanías)</td>
+            <td>Chamartín → <span class="m-line m-l1">L1</span> (dir. Valdecarros)</td>
+            <td><strong>Valdeacederas</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Sáb 26</strong> · Apartamento ↔ San Ginés</td>
+            <td><span class="m-line m-l1">L1</span></td>
+            <td>Valdeacederas</td>
+            <td><em>Directo</em></td>
+            <td><strong>Sol</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Dom 27</strong> · Apartamento → Barrio das Letras</td>
+            <td><span class="m-line m-l1">L1</span></td>
+            <td>Valdeacederas</td>
+            <td><em>Directo</em></td>
+            <td><strong>Antón Martín</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Dom 27</strong> · Prado / Moyano → Apartamento</td>
+            <td><span class="m-line m-l1">L1</span></td>
+            <td>Estación del Arte</td>
+            <td><em>Directo</em></td>
+            <td><strong>Valdeacederas</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Lun 28</strong> · Opción A: Parque de Atracciones</td>
+            <td><span class="m-line m-l1">L1</span> + <span class="m-line m-l10">L10</span></td>
+            <td>Valdeacederas</td>
+            <td>Plaza de Castilla → <span class="m-line m-l10">L10</span> (dir. Puerta del Sur)</td>
+            <td><strong>Batán</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Lun 28</strong> · Opción B1: MNCN</td>
+            <td><span class="m-line m-l1">L1</span> + <span class="m-line m-l10">L10</span></td>
+            <td>Valdeacederas</td>
+            <td>Plaza de Castilla → <span class="m-line m-l10">L10</span></td>
+            <td><strong>Nuevos Ministerios</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Lun 28</strong> · Opción B2: Museo de las Ilusiones</td>
+            <td><span class="m-line m-l1">L1</span></td>
+            <td>Valdeacederas</td>
+            <td><em>Directo</em></td>
+            <td><strong>Tirso de Molina</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Lun 28</strong> · Opción B3: IKONO</td>
+            <td><span class="m-line m-l1">L1</span></td>
+            <td>Valdeacederas</td>
+            <td><em>Directo</em></td>
+            <td><strong>Estación del Arte</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Mar 29</strong> · Apartamento → MAN</td>
+            <td><span class="m-line m-l1">L1</span> + <span class="m-line m-l4">L4</span></td>
+            <td>Valdeacederas</td>
+            <td>Bilbao → <span class="m-line m-l4">L4</span> (dir. Pinar de Chamartín)</td>
+            <td><strong>Serrano</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Mar 29</strong> · MAN → Residencia de Estudiantes</td>
+            <td><span class="m-line m-l4">L4</span> + <span class="m-line m-l6">L6</span></td>
+            <td>Serrano</td>
+            <td>Avenida de América → <span class="m-line m-l6">L6</span></td>
+            <td><strong>República Argentina</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Mar 29</strong> · Café Gijón → Apartamento</td>
+            <td><span class="m-line m-l4">L4</span> + <span class="m-line m-l1">L1</span></td>
+            <td>Colón</td>
+            <td>Bilbao → <span class="m-line m-l1">L1</span> (dir. Pinar de Chamartín)</td>
+            <td><strong>Valdeacederas</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Mér 30</strong> · Apartamento → Chamartín</td>
+            <td><span class="m-line m-l1">L1</span></td>
+            <td>Valdeacederas</td>
+            <td><em>Directo</em> (2 paradas)</td>
+            <td><strong>Chamartín</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Mér 30</strong> · Chamartín → Velintonia</td>
+            <td><span class="m-line m-l1">L1</span> + <span class="m-line m-l6">L6</span></td>
+            <td>Chamartín</td>
+            <td>Cuatro Caminos → <span class="m-line m-l6">L6</span> (dir. Laguna)</td>
+            <td><strong>Vicente Aleixandre</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Mér 30</strong> · Velintonia → Andén 0</td>
+            <td><span class="m-line m-l6">L6</span> + <span class="m-line m-l1">L1</span></td>
+            <td>Vicente Aleixandre</td>
+            <td>Cuatro Caminos → <span class="m-line m-l1">L1</span> (dir. Valdecarros)</td>
+            <td><strong>Iglesia</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Mér 30</strong> · Andén 0 → Chamartín → Pitis</td>
+            <td><span class="m-line m-l1">L1</span> + <span class="m-line m-renfe">C-7/C-8</span></td>
+            <td>Iglesia</td>
+            <td>Chamartín → <span class="m-line m-renfe">C-7 / C-8</span></td>
+            <td><strong>Pitis</strong></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- PITIS -->
+  <section id="pitis" class="panel">
+    <div class="card">
+      <h2>Aparcadoiro disuasorio de Pitis</h2>
+      <div class="info-grid">
+        <div class="info-box">
+          <strong>Capacidade e seguridade</strong><br>
+          Arredor de 400 prazas, valado, iluminado, con barreiras e videovixilancia 24 h.
+        </div>
+        <div class="info-box warm">
+          <strong>Acceso sen etiqueta</strong><br>
+          Situado xusto no bordo da M-40, ideal para evitar cruzar barrios residenciais cun coche sen etiqueta.
+        </div>
+      </div>
+      <div class="note">
+        <strong>Consello:</strong> non deixar obxectos de valor nin bolsos á vista dentro do vehículo.
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Compra de tarxetas e billetes en Pitis</h2>
+      <p>Ao entrar no vestíbulo común da estación desde o aparcadoiro, hai dous tipos de máquinas distintas:</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Máquina</th>
+            <th>Que se merca</th>
+            <th>Detalles</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Vermella e branca</strong> (Metro de Madrid)</td>
+            <td>Tarxeta <strong>Multi</strong> (2,50 €)</td>
+            <td>Pegadas á parede, antes dos tornos da liña 7. No total da viaxe están previstas <strong>60 viaxes (6 bonos Metrobús de 10 viaxes)</strong> para os 4. Podedes cargar 2 ou 3 bonos ao chegar e ir recargando sobre a marcha. É multipersoal.</td>
+          </tr>
+          <tr>
+            <td><strong>Gris / morada</strong> (Renfe Cercanías)</td>
+            <td>Billetes simples a <strong>Chamartín</strong></td>
+            <td><strong>1,70 €/persoa</strong> (6,80 € en total para 4). Entrégase nun soporte recargable <em>Renfe&amp;Tú</em> (gardar para a volta).</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>Paso a paso coas maletas (1 só transbordo)</h2>
+      <ol class="step-list">
+        <li><strong>En Pitis:</strong> baixar ao andén de Cercanías en ascensor e coller a liña <span class="m-line m-renfe">C-7 / C-8</span> dirección centro (2 paradas, uns 10–12 min).</li>
+        <li><strong>En Chamartín:</strong> baixar do tren e seguir os sinais accesibles (ascensores e escaleiras mecánicas) ata o <strong>Metro <span class="m-line m-l1">L1</span></strong> dirección <em>Valdecarros</em>.</li>
+        <li><strong>En Valdeacederas:</strong> baixar tras só 2 paradas (<em>Plaza de Castilla → Valdeacederas</em>).</li>
+        <li><strong>A pé:</strong> uns 6 minutos polo chairo ata a rúa de San Leopoldo, 23.</li>
+      </ol>
+      <div class="note">
+        <span class="badge warn">Ollo coas escaleiras</span> A estación de <strong>Valdeacederas</strong> é antiga e non ten ascensor (si ten escaleiras mecánicas de subida e pequenos tramos de escaleiras fixas para saír á rúa). Se levades maletas moi pesadas, a parada próxima con ascensor é Plaza de Castilla (5–6 min máis a pé).
+      </div>
+    </div>
+  </section>
+
+  <!-- ALOXAMENTO E CHECKLIST -->
+  <section id="aloxamento" class="panel">
+    <div class="card">
+      <h2>Plaza Castilla Apartments Derecha</h2>
+      <div class="info-grid">
+        <div class="info-box">
+          <strong>Dirección</strong><br>
+          Rúa de San Leopoldo, 23<br>
+          Tetuán / Ventilla, Madrid
+        </div>
+        <div class="info-box lavender">
+          <strong>Check-in e fianza</strong><br>
+          Pasarela oficial <em>Upmarket</em>. Rexistro dos 4 hóspedes a man (non fai falta subir foto do DNI). Pide gardar tarxeta para fianza de 150 € (cargo 0 €).
+        </div>
+      </div>
+      <div class="note">
+        <strong>Hora de saída:</strong> non máis tarde das 11:00 h (mércores 30).
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Supermercados próximos</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Establecemento</th>
+            <th>Dirección</th>
+            <th>Distancia aproximada</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Supermercado Dia</strong></td>
+            <td>Recomendado no pack de Booking</td>
+            <td>Moi próximo ao apartamento</td>
+          </tr>
+          <tr>
+            <td><strong>Mercado de San Leopoldo</strong></td>
+            <td>Rúa de San Leopoldo, 8</td>
+            <td>1–2 min a pé (mesmo abre os domingos)</td>
+          </tr>
+          <tr>
+            <td><strong>Supermercado de proximidade</strong></td>
+            <td>Rúa de San Leopoldo, 2</td>
+            <td>2 min a pé</td>
+          </tr>
+          <tr>
+            <td><strong>Unide Market</strong></td>
+            <td>Rúa de Alemania, 10</td>
+            <td>4–5 min a pé</td>
+          </tr>
+          <tr>
+            <td><strong>Carrefour Express</strong></td>
+            <td>Rúa de Núñez Morgado, 7</td>
+            <td>Preto de Chamartín</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>Lista de comprobación antes e durante a viaxe</h2>
+      <label class="check-item"><input type="checkbox"><span>Completar check-in en liña en Upmarket (teléfono con prefixo +34).</span></label>
+      <label class="check-item"><input type="checkbox"><span>Comprobar nas condicións de Booking a fianza de 150 € do apartamento.</span></label>
+      <label class="check-item"><input type="checkbox"><span>Levar DNI ou pasaporte de todas as persoas.</span></label>
+      <label class="check-item"><input type="checkbox"><span>Confirmar as entradas da Casa Museo de Lope de Vega (domingo 27, 12:00 h).</span></label>
+      <label class="check-item"><input type="checkbox"><span>Confirmar as entradas do Museo do Prado (domingo 27, 15:30 h).</span></label>
+      <label class="check-item"><input type="checkbox"><span>Chamar á Sociedad Cervantina e á Estación de Chamberí (Andén 0) para confirmar visitas e reservas de Nadal.</span></label>
+      <label class="check-item"><input type="checkbox"><span>Decidir o luns 28 segundo o frío: Opción A (Parque de Atracciones) ou Opción B (MNCN, Ilusiones ou IKONO).</span></label>
+      <label class="check-item"><input type="checkbox"><span>Gardar o soporte Renfe&amp;Tú de Pitis para a volta do mércores 30.</span></label>
+    </div>
+  </section>
+
+
+  <!-- LISTA MALETA -->
+  <section id="maleta" class="panel">
+    <div class="card">
+      <h2>Lista da maleta</h2>
+      <p>Vai marcando cada cousa a medida que a metas na maleta (gárdase automaticamente no navegador).</p>
+
+      <h3>Hixiene e coidado persoal</h3>
+      <label class="check-item"><input type="checkbox"><span>Neceseres</span></label>
+      <label class="check-item"><input type="checkbox"><span>Lacas</span></label>
+      <label class="check-item"><input type="checkbox"><span>Gafas e lentillas</span></label>
+      <label class="check-item"><input type="checkbox"><span>Secador</span></label>
+      <label class="check-item"><input type="checkbox"><span>Botiquín</span></label>
+
+      <h3>Roupa e calzado</h3>
+      <label class="check-item"><input type="checkbox"><span>Pixamas</span></label>
+      <label class="check-item"><input type="checkbox"><span>Mudas interiores</span></label>
+      <label class="check-item"><input type="checkbox"><span>Roupa catro días</span></label>
+      <label class="check-item"><input type="checkbox"><span>Anoraks</span></label>
+      <label class="check-item"><input type="checkbox"><span>Kit pucho, luvas e braga</span></label>
+      <label class="check-item"><input type="checkbox"><span>Tenis ou botas</span></label>
+
+      <h3>Lectura, ocio e nenas</h3>
+      <label class="check-item"><input type="checkbox"><span>Libros</span></label>
+      <label class="check-item"><input type="checkbox"><span>Kobo</span></label>
+      <label class="check-item"><input type="checkbox"><span>Material de pintura nenas (cadernos, lata pequena de acuarelas e pinceis de auga)</span></label>
+      <label class="check-item"><input type="checkbox"><span>Xogos e xoguetes</span></label>
+
+      <h3>Electrónica</h3>
+      <label class="check-item"><input type="checkbox"><span>Cargadores</span></label>
+      <label class="check-item"><input type="checkbox"><span>Batería externa iPhone</span></label>
+      <label class="check-item"><input type="checkbox"><span>Auriculares</span></label>
+
+      <h3>Documentación</h3>
+      <label class="check-item"><input type="checkbox"><span>DNI</span></label>
+      <label class="check-item"><input type="checkbox"><span>Tarxetas sanitarias</span></label>
+      <label class="check-item"><input type="checkbox"><span>Tarxetas sanitarias europeas</span></label>
+    </div>
+  </section>
+
+  <!-- REPOSITORIO DE SITIOS (PLAN B) -->
+  <section id="repositorio" class="panel">
+    <div class="card">
+      <h2>Repositorio de sitios e plans alternativos (Plan B)</h2>
+      <p>Recámara de lugares literarios, museos e recunchos descartados do plan principal para botar man deles se algún plan cae ou se vos apetece un cambio de última hora.</p>
+
+      <h3>Museos e casas-museo</h3>
+
+      <div class="stop-item highlight">
+        <div class="stop-title">Museo Sorolla</div>
+        <div class="stop-meta">Paseo del General Martínez Campos, 37 · Zona Chamberí / Iglesia</div>
+        <p>A casa e taller orixinal do pintor Joaquín Sorolla, cun xardín andaluz interior moi coidado. Convínsase comprobar na súa web se está aberto ao público nesas datas ou se hai obras/reformas en curso.</p>
+      </div>
+
+      <div class="stop-item highlight">
+        <div class="stop-title">Museo Cerralbo</div>
+        <div class="stop-meta">Rúa de Ventura Rodríguez, 17 · Zona Plaza de España / Templo de Debod</div>
+        <p>Palacete do século XIX conservado case tal cal vivía o XVII Marqués de Cerralbo, cheo de salóns, pinturas, reloxos, armaduras e mobles de época. Moi vistoso para as nenas polo aire de «casa de conto».</p>
+      </div>
+
+      <div class="stop-item highlight">
+        <div class="stop-title">Palacio de Liria</div>
+        <div class="stop-meta">Rúa de la Princesa, 20 · Zona Ventura Rodríguez / Plaza de España</div>
+        <p>Residencia histórica da Casa de Alba en Madrid, aberta mediante visitas guiadas con reserva previa. Gran colección de arte (Goya, Velázquez, Tiziano) e biblioteca histórica.</p>
+      </div>
+
+      <div class="stop-item highlight">
+        <div class="stop-title">Museo Lázaro Galdiano</div>
+        <div class="stop-meta">Rúa de Serrano, 122 · Zona República Argentina / Residencia de Estudiantes</div>
+        <p>Antiga mansión do coleccionista José Lázaro Galdiano, moi preto da <strong>Residencia de Estudiantes</strong>. Alberga obras moi potentes como <em>El Aquelarre</em> de Goya e unha colección de artes decorativas e xoias espectacular.</p>
+      </div>
+
+      <div class="stop-item">
+        <div class="stop-title">Museo del Romanticismo</div>
+        <div class="stop-meta">Rúa de San Mateo, 13 · Zona Bilbao / Tribunal</div>
+        <p>Recrea un palacete decimonónico con obxectos e salas dedicadas a autores como <strong>Larra</strong>, <strong>Espronceda</strong> ou <strong>Bécquer</strong>, e ten un xardín interior precioso.</p>
+      </div>
+
+      <div class="stop-item">
+        <div class="stop-title">Museo de Historia de Madrid</div>
+        <div class="stop-meta">Rúa de Fuencarral, 78 · Metro Tribunal (<span class="m-line m-l1">L1</span>)</div>
+        <p>Portada barroca de Pedro de Ribera, entrada gratuíta e unha <strong>maqueta histórica de Madrid de 1830</strong> impresionante para ver coas nenas.</p>
+      </div>
+
+      <div class="stop-item">
+        <div class="stop-title">Casa Museo de Ratón Pérez</div>
+        <div class="stop-meta">Rúa do Arenal, 8 · A 2 pasos de San Ginés</div>
+        <p>Guiño divertido para as nenas nado do conto que o xesuíta <strong>Luis Coloma</strong> lle escribiu ao rei Afonso XIII cando lle caeu un dente con oito anos.</p>
+      </div>
+
+      <h3>Lugares literarios e institucións</h3>
+
+      <div class="stop-item highlight">
+        <div class="stop-title">Residencia de Señoritas (actual Fundación José Ortega y Gasset - Gregorio Marañón)</div>
+        <div class="stop-meta">Rúa de Fortuny, 53 · Zona Chamberí / Gregorio Marañón</div>
+        <p>Fundada en <strong>1915</strong> e dirixida por <strong>María de Maeztu</strong>, foi o primeiro centro oficial destinado a fomentar o ensino universitario das mulleres en España. Por aquí pasaron figuras esenciais como <strong>Clara Campoamor, Victoria Kent, Maruja Mallo, Zenobia Camprubí</strong> ou <strong>María Zambrano</strong>.</p>
+      </div>
+
+      <div class="stop-item highlight">
+        <div class="stop-title">Real Academia Española (RAE)</div>
+        <div class="stop-meta">Rúa de Felipe IV, 4 · Xusto detrás do Museo do Prado</div>
+        <p>A dous minutos a pé saíndo do Museo do Prado camiño da Cuesta de Moyano. Merece a pena achegarse á súa fachada neoclásica de finais do século XIX.</p>
+      </div>
+
+      <div class="stop-item highlight">
+        <div class="stop-title">Sociedad Cervantina (Imprenta del Quijote)</div>
+        <div class="stop-meta">Rúa de Atocha, 87 · Visita guiada (reserva previa)</div>
+        <p>No lugar da antiga imprenta de Juan de la Cuesta. Visitas guiadas habituais os domingos (12:00 h) e os martes (18:30 h). Convén confirmar horarios de Nadal.</p>
+      </div>
+
+
+
+      <div class="stop-item">
+        <div class="stop-title">Instituto Cervantes</div>
+        <div class="stop-meta">Rúa de Alcalá, 49 · Fronte a Cibeles</div>
+        <p>O impresionante edificio das Cariátides. Adoita ter exposicións temporais e acceso puntuado á <em>Caja de las Letras</em>.</p>
+      </div>
+
+      <div class="stop-item">
+        <div class="stop-title">Café Comercial</div>
+        <div class="stop-meta">Glorieta de Bilbao, 7 · Metro Bilbao (<span class="m-line m-l1">L1</span> / <span class="m-line m-l4">L4</span>)</div>
+        <p>Outro dos grandes cafés literarios (fundado en 1887), frecuente parada de <strong>Antonio Machado</strong> e <strong>Blas de Otero</strong>. Queda xusto no voso transbordo do martes 29.</p>
+      </div>
+
+      <h3>Paseos, arquitectura e recunchos históricos</h3>
+
+
+
+      <div class="stop-item">
+        <div class="stop-title">Catedral de la Almudena e Muralla árabe</div>
+        <div class="stop-meta">A 5 min da Praza de Oriente</div>
+        <p>Bo remate nocturno se vos sobra folgos o sábado 26 tras San Ginés e o Palacio Real.</p>
+      </div>
+
+      <div class="stop-item">
+        <div class="stop-title">Palacio de Longoria</div>
+        <div class="stop-meta">Rúa de Fernando VI, 6 · Zona Bilbao / Alonso Martínez</div>
+        <p>A gran xoia modernista de Madrid e actual sede da SGAE. Moi fotoxénico por fóra.</p>
+      </div>
+    </div>
+  </section>
+  </div>
+
+</div>
+
+<script>
+  (function () {
+    document.documentElement.classList.add('js-enabled');
+
+    var buttons = document.querySelectorAll('.tab-btn');
+    var panels = document.querySelectorAll('.panel');
+
+    function showTab(tabId) {
+      var target = document.getElementById(tabId);
+      if (!target) return;
+      for (var i = 0; i < buttons.length; i++) {
+        buttons[i].classList.toggle('active', buttons[i].getAttribute('data-tab') === tabId);
+      }
+      for (var j = 0; j < panels.length; j++) {
+        panels[j].classList.toggle('active', panels[j].id === tabId);
+      }
+    }
+
+    for (var k = 0; k < buttons.length; k++) {
+      buttons[k].addEventListener('click', function (e) {
+        e.preventDefault();
+        var id = this.getAttribute('data-tab');
+        showTab(id);
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        try {
+          history.replaceState(null, '', '#' + id);
+        } catch (err) {}
+      });
+    }
+
+    if (window.location.hash) {
+      showTab(window.location.hash.substring(1));
+    }
+
+    var checkboxes = document.querySelectorAll('.check-item input[type="checkbox"]');
+    for (var m = 0; m < checkboxes.length; m++) {
+      (function (cb, index) {
+        try {
+          var saved = localStorage.getItem('madrid_check_v12_' + index);
+          if (saved === 'true') {
+            cb.checked = true;
+            cb.closest('.check-item').classList.add('done');
+          }
+        } catch (err) {}
+        cb.addEventListener('change', function () {
+          cb.closest('.check-item').classList.toggle('done', cb.checked);
+          try {
+            localStorage.setItem('madrid_check_v12_' + index, cb.checked);
+          } catch (err) {}
+        });
+      })(checkboxes[m], m);
+    }
+  })();
+</script>
+
+</body>
+</html>
